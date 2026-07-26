@@ -1,0 +1,38 @@
+.theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 100;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 999px;
+  background: var(--card-bg);
+  color: var(--text-h);
+  cursor: pointer;
+  transition: transform 120ms ease, opacity 160ms ease;
+}
+
+.theme-toggle:hover {
+  transform: translateY(-1px);
+  opacity: 0.85;
+}
+
+.theme-toggle:active {
+  transform: translateY(0);
+}
+
+.theme-toggle svg {
+  width: 18px;
+  height: 18px;
+}
+
+@media (max-width: 560px) {
+  .theme-toggle {
+    top: 14px;
+    right: 14px;
+  }
+}

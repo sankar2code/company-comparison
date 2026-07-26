@@ -1,0 +1,103 @@
+.markdown {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.markdown .md-heading {
+  margin: 14px 0 2px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text-h);
+}
+
+.markdown h2.md-heading {
+  font-size: 19px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+.markdown h2.md-heading:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.markdown h3.md-heading {
+  font-size: 15px;
+}
+
+.markdown p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 155%;
+  color: var(--text-h);
+}
+
+.markdown ul,
+.markdown ol {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.markdown li {
+  font-size: 15px;
+  line-height: 150%;
+  color: var(--text-h);
+}
+
+.markdown code {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 13px;
+  background: var(--accent-bg);
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+
+.markdown .md-code {
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 13px;
+  background: var(--accent-bg);
+  padding: 10px 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 0;
+}
+
+.markdown hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 6px 0;
+}
+
+.md-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.markdown th,
+.markdown td {
+  text-align: left;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.markdown thead th {
+  background: var(--field-bg);
+  color: var(--text-h);
+  font-weight: 700;
+}
+
+.markdown tbody tr:last-child td {
+  border-bottom: none;
+}

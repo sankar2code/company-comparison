@@ -1,0 +1,148 @@
+.graph-block {
+  margin: 4px 0 20px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: var(--field-bg);
+}
+
+.graph-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.graph-search input {
+  font: inherit;
+  font-size: 13px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  color: var(--text-h);
+  outline: none;
+  width: 160px;
+}
+
+.graph-search input:focus {
+  border-color: var(--accent-border);
+}
+
+.graph-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.graph-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font: inherit;
+  font-size: 11.5px;
+  text-transform: capitalize;
+  color: var(--text-h);
+  background: var(--card-bg);
+  border: none;
+  border-radius: 999px;
+  padding: 4px 10px;
+  cursor: pointer;
+  transition: opacity 120ms ease;
+}
+
+.graph-legend-item.is-hidden {
+  opacity: 0.35;
+}
+
+.graph-legend-shared {
+  cursor: default;
+  opacity: 0.9;
+}
+
+.graph-swatch {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.graph-canvas {
+  position: relative;
+  width: 100%;
+}
+
+.graph-block svg {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 640 / 440;
+  display: block;
+  border-radius: 12px;
+  background: var(--bg);
+  cursor: grab;
+}
+
+.graph-link {
+  stroke: var(--border);
+  stroke-width: 1.2;
+  transition: opacity 150ms ease;
+}
+
+.graph-link-shared {
+  stroke: #f59e0b;
+  stroke-width: 2.4;
+}
+
+.graph-node {
+  cursor: pointer;
+  transition: opacity 150ms ease;
+}
+
+.graph-circle {
+  stroke: var(--bg);
+  stroke-width: 2;
+}
+
+.graph-circle-shared {
+  stroke: #f59e0b;
+  stroke-width: 3;
+}
+
+.graph-circle-match {
+  stroke: var(--text-h);
+  stroke-width: 3;
+}
+
+.graph-label {
+  font-size: 10px;
+  font-weight: 600;
+  fill: var(--text);
+  pointer-events: none;
+  user-select: none;
+}
+
+.graph-tooltip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: var(--pill-bg);
+  color: var(--pill-text);
+  font-size: 12px;
+  line-height: 145%;
+  padding: 8px 11px;
+  border-radius: 10px;
+  max-width: 200px;
+  z-index: 5;
+  transition: opacity 100ms ease;
+}
+
+.graph-hint {
+  margin: 10px 2px 0;
+  font-size: 12px;
+  color: var(--text);
+  opacity: 0.7;
+}
